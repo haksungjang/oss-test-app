@@ -1,6 +1,7 @@
 # 직접 의존성
 flask==2.0.1
 requests==2.25.1
+ESLint==8.33.0
 
 # 취약 버전 (알려진 CVE 포함)
 Pillow==9.0.0
